@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+}
+
+html, body {
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(1200px 800px at 20% 10%, rgba(59,130,246,0.10), transparent 60%),
+              radial-gradient(900px 700px at 80% 20%, rgba(16,185,129,0.10), transparent 55%),
+              radial-gradient(900px 700px at 60% 90%, rgba(99,102,241,0.10), transparent 55%),
+              white;
+}
